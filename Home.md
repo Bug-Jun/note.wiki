@@ -1,5 +1,5 @@
 ## 1.语言及框架笔记
-javascript
+[JavaScript](https://github.com/Bug-Jun/note/wiki/javascript)
 
 ## 2.数据库笔记
 
