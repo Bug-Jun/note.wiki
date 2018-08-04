@@ -1,6 +1,6 @@
 ### 1.语言及框架笔记
 [JavaScript](https://github.com/Bug-Jun/note/wiki/javascript)  
-Vue.js  
+[Vue.js](https://github.com/Bug-Jun/note/wiki/vue_js)  
 Laravel
 
 ### 2.数据库笔记
