@@ -11,4 +11,4 @@ Linux
 
 ### 4.开发工具笔记
 [NPM](https://github.com/Bug-Jun/note/wiki/npm)  
-Composer
+[Composer](https://github.com/Bug-Jun/note/wiki/composer)  

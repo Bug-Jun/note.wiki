@@ -14,3 +14,10 @@ su root
 重启：/etc/init.d/apache2 restart
 停止：/etc/init.d/apache2 stop
 ```
+
+### Ubuntu-mysql命令
+```
+启动：service mysql start
+重启：service mysql restart
+停止：service mysql stop
+```
